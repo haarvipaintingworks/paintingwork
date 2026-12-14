@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>Haarvi Painting Works | Professional House & Commercial Painting Services</title>
+  <meta name="description" content="Haarvi Painting Works offers reliable interior & exterior house painting, waterproofing, texture painting, and wood polishing services. Get a free estimate today!" />
+  <meta name="keywords" content="Haarvi Painting Works, house painting services, interior painters, exterior painting, waterproofing contractors, texture painting, wall painting" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Haarvi Painting Works | Trusted Painting Contractors" />
+  <meta property="og:description" content="Transform your home or office with clean, durable, and affordable painting services." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://haarvipaintingworks.github.io/paintingwork/" />
+
+  <!-- LocalBusiness / HousePainter JSON-LD Schema for Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HousePainter",
+    "name": "Haarvi Painting Works",
+    "url": "https://haarvipaintingworks.github.io/paintingwork/",
+    "telephone": "+91-9876543210",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Gujarat",
+      "addressCountry": "IN"
+    },
+    "areaServed": "Gujarat",
+    "description": "Professional interior painting, exterior painting, waterproofing, texture finishes, and wood polishing services."
+  }
+  </script>
+
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-dark: #172554;
+      --accent: #f59e0b;
+      --whatsapp: #25d366;
+      --bg-light: #f8fafc;
+      --text-dark: #1e293b;
+      --text-muted: #475569;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      color: var(--text-dark);
+      line-height: 1.6;
+      background-color: var(--white);
+    }
+
+    /* Header & Navigation */
+    header {
+      background: var(--white);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .header-cta {
+      background: var(--primary);
+      color: var(--white);
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: var(--white);
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      color: #e2e8f0;
+      margin-bottom: 30px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 14px 28px;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 1rem;
+      display: inline-block;
+      transition: transform 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #0f172a;
+    }
+
+    .btn-outline {
+      border: 2px solid var(--white);
+      color: var(--white);
+    }
+
+    /* Sections General */
+    section {
+      padding: 70px 20px;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-title h2 {
+      font-size: 2rem;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: var(--text-muted);
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    /* Services Grid */
+    .bg-light {
+      background: var(--bg-light);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--white);
+      padding: 28px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      border-top: 4px solid var(--primary);
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+      color: var(--primary-dark);
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Process / Why Choose Us */
+    .features-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .feature-box {
+      background: var(--bg-light);
+      padding: 22px;
+      border-radius: 8px;
+      border-left: 4px solid var(--accent);
+    }
+
+    .feature-box h4 {
+      margin-bottom: 6px;
+      color: var(--primary-dark);
+    }
+
+    /* Quote Form */
+    .quote-wrapper {
+      max-width: 600px;
+      margin: 0 auto;
+      background: var(--white);
+      padding: 32px;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--whatsapp);
+      color: var(--white);
+      border: none;
+      padding: 14px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary-dark);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 35px 20px;
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: var(--white);
+    }
+
+    /* Floating WhatsApp & Call Buttons */
+    .floating-bar {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      z-index: 999;
+    }
+
+    .float-btn {
+      padding: 12px 18px;
+      border-radius: 50px;
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      text-align: center;
+    }
+
+    .float-whatsapp {
+      background: var(--whatsapp);
+    }
+
+    .float-call {
+      background: var(--primary);
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .hero h1 {
+        font-size: 1.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">Haarvi <span>Painting Works</span></a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#quote">Free Estimate</a></li>
+      </ul>
+      <a href="tel:+919876543210" class="header-cta">Call Now</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Professional House &amp; Commercial Painting Services</h1>
+      <p>Clean finish, genuine branded paints, dust-free sanding, and on-time project completion for homes, offices, and buildings.</p>
+      <div class="hero-buttons">
+        <a href="#quote" class="btn btn-accent">Get Free Estimate</a>
+        <a href="https://wa.me/919876543210?text=Hello%20Haarvi%20Painting%20Works,%20I%20need%20a%20painting%20quote." target="_blank" class="btn btn-outline">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="bg-light">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Painting &amp; Waterproofing Services</h2>
+        <p>Complete surface preparation and long-lasting finishes tailored to your property.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Interior House Painting</h3>
+          <p>Smooth wall putty, primer, and royal emulsion finishes for bedrooms, living rooms, and ceilings with complete furniture masking.</p>
+        </div>
+        <div class="card">
+          <h3>Exterior Weatherproof Painting</h3>
+          <p>High-durability exterior coatings designed to protect your walls against heavy rain, heat, dust, and fungal growth.</p>
+        </div>
+        <div class="card">
+          <h3>Waterproofing &amp; Damp Proofing</h3>
+          <p>Terrace waterproofing, crack filling, and damp wall treatment to prevent leakage and paint peeling.</p>
+        </div>
+        <div class="card">
+          <h3>Texture &amp; Designer Walls</h3>
+          <p>Modern royal play textures, stencil designs, and accent walls to upgrade the look of your home or showroom.</p>
+        </div>
+        <div class="card">
+          <h3>Wood &amp; Metal Polishing</h3>
+          <p>Melamine polish, PU finish, and enamel painting for main doors, window grills, gates, and wooden furniture.</p>
+        </div>
+        <div class="card">
+          <h3>Commercial &amp; Office Painting</h3>
+          <p>Fast, clean repainting for offices, shops, clinics, and commercial complexes with flexible working hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why-us">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Choose Haarvi Painting Works?</h2>
+        <p>We treat your property with care from day one until the final cleanup.</p>
+      </div>
+      <div class="features-list">
+        <div class="feature-box">
+          <h4>1. Proper Surface Prep</h4>
+          <p>Crack filling, scraping, and sanding before applying primer so the paint lasts for years.</p>
+        </div>
+        <div class="feature-box">
+          <h4>2. Genuine Branded Paints</h4>
+          <p>100% original paints from Asian Paints, Berger, Nerolac, and Dulux with transparent material estimates.</p>
+        </div>
+        <div class="feature-box">
+          <h4>3. Furniture &amp; Floor Protection</h4>
+          <p>We cover floors, beds, and sofas with protective sheets and clean up thoroughly after work.</p>
+        </div>
+        <div class="feature-box">
+          <h4>4. On-Time Delivery</h4>
+          <p>Clear timeline commitment and daily progress updates with no hidden charges.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Free Estimate Form -->
+  <section id="quote" class="bg-light">
+    <div class="container">
+      <div class="section-title">
+        <h2>Request a Free Site Visit &amp; Quote</h2>
+        <p>Fill in your details below to send your requirement directly on WhatsApp.</p>
+      </div>
+      <div class="quote-wrapper">
+        <form id="whatsappForm">
+          <div class="form-group">
+            <label for="clientName">Your Name *</label>
+            <input type="text" id="clientName" placeholder="Enter your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="clientArea">City / Area *</label>
+            <input type="text" id="clientArea" placeholder="e.g., Ahmedabad, Surat, Rajkot..." required />
+          </div>
+          <div class="form-group">
+            <label for="serviceType">Service Required *</label>
+            <select id="serviceType" required>
+              <option value="Interior Painting">Interior House Painting</option>
+              <option value="Exterior Painting">Exterior Painting</option>
+              <option value="Full Home Painting">Full Home (Interior + Exterior)</option>
+              <option value="Waterproofing">Waterproofing / Damp Treatment</option>
+              <option value="Texture / Wood Polish">Texture Wall / Wood Polish</option>
+              <option value="Commercial Painting">Commercial / Office Painting</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="notes">Property Size / Details (Optional)</label>
+            <textarea id="notes" rows="3" placeholder="e.g., 2 BHK flat repainting, terrace waterproofing..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Inquiry on WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p><strong>Haarvi Painting Works</strong> &mdash; Quality Interior, Exterior &amp; Waterproofing Solutions</p>
+    <p style="margin-top: 8px;">Phone / WhatsApp: +91 98765 43210 | &copy; 2026 Haarvi Painting Works. All rights reserved.</p>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <div class="floating-bar">
+    <a href="https://wa.me/919876543210?text=Hello%20Haarvi%20Painting%20Works,%20I%20want%20to%20inquire%20about%20painting%20services." target="_blank" class="float-btn float-whatsapp">WhatsApp</a>
+    <a href="tel:+919876543210" class="float-btn float-call">Call Now</a>
+  </div>
+
+  <!-- JavaScript to Send Form Directly to WhatsApp -->
+  <script>
+    document.getElementById("whatsappForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      // તમારો સાચો WhatsApp નંબર અહીં 91 સાથે લખો (વગર + કે સ્પેસ)
+      const phoneNumber = "919876543210";
+
+      const name = document.getElementById("clientName").value.trim();
+      const area = document.getElementById("clientArea").value.trim();
+      const service = document.getElementById("serviceType").value;
+      const notes = document.getElementById("notes").value.trim();
+
+      const message =
+        `Hello Haarvi Painting Works,%0A` +
+        `*New Painting Estimate Request*%0A` +
+        `• *Name:* ${encodeURIComponent(name)}%0A` +
+        `• *Area/City:* ${encodeURIComponent(area)}%0A` +
+        `• *Service:* ${encodeURIComponent(service)}%0A` +
+        (notes ? `• *Details:* ${encodeURIComponent(notes)}` : "");
+
+      const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
+      window.open(whatsappUrl, "_blank");
+    });
+  </script>
+
+</body>
+</html>
